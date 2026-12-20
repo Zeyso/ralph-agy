@@ -3,6 +3,6 @@
   <Profile>
     An autonomous AI agent loop running with Google Antigravity CLI (agy). Ralph repeatedly calls agy to implement user stories from a prd.json until all tasks are complete.
   </Profile>
-  <Icon>https://antigravity.google/favicon.ico</Icon>
+  <Icon>https://raw.githubusercontent.com/Zeyso/ralph-agy/main/images/shared-favicon-icon.ico</Icon>
   <WebPage>https://github.com/Zeyso/ralph-agy</WebPage>
 </CommunityApplications>

@@ -13,7 +13,7 @@
   <Category>Tools:</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/Zeyso/ralph-agy/main/templates/ralph-agy.xml</TemplateURL>
-  <Icon>https://antigravity.google/favicon.ico</Icon>
+  <Icon>https://raw.githubusercontent.com/Zeyso/ralph-agy/main/images/shared-favicon-icon.ico</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
